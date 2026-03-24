@@ -2,11 +2,11 @@
 <h3 align="left">
     Shaping the Future with AI, ML & Web Experiences<br>
     I combine the power of AI, machine learning, and web development to craft smart, user-centered solutions.<br>
-    From personalizing learning 📚 to enhancing shopping experiences 🛍️, I create technology that feels human.<br><br>
+    From personalizing learning 📚 to enhancing real time experiences 🛍️, I create technology that feels human.<br><br>
     <strong>What I Do:</strong><br>
     🤖 Build AI models for personalized and engaging experiences.<br>
     🌐 Design dynamic, user-friendly websites that work seamlessly and ServiceNow Dashboards to get Cool Interactions.<br>
-    🛒 Innovate in phygital retail, redefining how people shop.<br>
+    <br>
     🤝 Collaborate with teams to bring bold ideas to life.<br><br>
     I’m passionate about building intuitive and impactful solutions.<br>
     Let’s create the future together! ✨
