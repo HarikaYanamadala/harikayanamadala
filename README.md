@@ -17,8 +17,6 @@
 
 - 🔭 I’m currently working on **Bone Fracture Detection**
 
-- 🌱 I’m currently learning **Blockchain And Generative AI**
-
 - 📝 I regularly write articles on medium and linkedin
 
 <h3 align="left">Connect with me:</h3>
